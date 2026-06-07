@@ -6,7 +6,7 @@
 
 - **Student ID:** 23127152 
 
-- **Link GitHub Repository:** 
+- **Link GitHub Repository:** https://github.com/Anhnguyenk835/Testing-HW1.git
 
 - **Demo video playlist link (YouTube Unlisted):** 
 https://www.youtube.com/watch?v=NTQEVh4X6zY&list=PL8e7bmkvU5oikuP-MU8AvqZBHgAjCx5eS
